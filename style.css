@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Pooppins&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Pooppins', sans-serif;
+}
+#navbar{
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    padding: .5rem 5rem;
+    box-shadow: 5px 5px 20px rgba(0,0,0,.5);
+    background: black;
+}
+.navbar .navbar-brand{
+    font-size: 25px;
+    font-weight: 800;
+    color: #29f700 !important;
+}
+#navbarSupportedContent a{
+    font-size: 18px;
+    font-weight: 500;
+    color: #fff !important;
+}
+#navbarSupportedContent a:hover{
+    border-bottom: 2px solid #29f700;
+}
+#navbarSupportedContent button{
+    background: #29f700;
+    width: 5rem;
+    border-radius: 15px;
+}
+section{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;  
+    align-items: center;
+}
+#home{
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.4)), url(bg.jpeg);
+    background-size: cover;
+    background-position: center;
+    flex-direction: column;
+}
+#home h1{
+    font-size: 100px;
+    color: #fff;
+    letter-spacing: 3px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-shadow: 0px 1px 0px #ccc,
+                 0px 2px 0px #ccc,
+                 0px 3px 0px #ccc,
+                 0px 4px 0px #ccc,
+                 0px 5px 0px #ccc,
+                 0px 6px 0px #ccc,
+                 0px 7px 0px #ccc;
+
+}
+#home p{
+    font-size: 18px;
+    color:#fff;
+}
+#home .input-group{
+    width: 40%;
+    height: 45px;
+}
+.signin{
+    background: #29f700 !important;
+    width: 8rem;
+    border-radius: 15px;
+    color: #fff !important;
+    box-shadow: 2px 4px 5px rgba(0,0,0,.3);
+}
+
+#about{
+    background: linear-gradient(to right,#ea1d6f,#eb466b 100%)
+}
+#about h1{
+    font-weight: 800;
+    font-size: 50px;
+    color: #ccc;
+}
+#about p{
+    font-size: 18px;
+    color: #fff;
+    text-align: justify;
+}
